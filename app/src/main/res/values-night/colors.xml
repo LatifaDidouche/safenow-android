@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--    splash-->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background">#353C3A</color>
+    <color name="titre_principal">#FFFFFF</color>
+    <color name="sous_titre">#82ADEE</color>
+    <color name="texte">#FFFFFF</color>
+    <color name="primary_button">#00407A</color>
+    <color name="border_primary_button">#82ADEE</color>
+    <color name ="ring_color">#1AFFFFFF</color>
+    <color name="ring_border">#1AFFFFFF</color>
+    <color name ="ring_color_outer">#0DFFFFFF</color>
+    <color name="ring_border_outer">#0DFFFFFF</color>
+
+    <!--    simulation-->
+    <color name="hero_title_color">#E0E2E2</color>
+    <color name="body_text_color">#C1C9C7</color>
+    <color name="icon">#FFFFFF</color>
+    <color name="bar_bg">#33DBD8D8</color>
+
+    <!-- Alert History – surfaces -->
+    <color name="surface_container_low">#222426</color>
+    <color name="surface_container_high">#2E3032</color>
+    <color name="surface_variant">#3A3C3E</color>
+    <color name="on_surface">#E2E2E6</color>
+    <color name="on_surface_variant">#C2C6D1</color>
+
+    <!-- Accents -->
+    <color name="outline">#8E9192</color>
+    <color name="outline_variant">#42474E</color>
+    <color name="nav_inactive">#8E9192</color>
+    <color name="tertiary">#FFB77C</color>
+
+    <color name="location_row_color">#1AFFFFFF</color>
+    <!-- Home -->
+    <color name="scenario_card_bg">#2A2C2E</color>
+    <color name="topbar_icon_color">#A6C8FF</color>
+    <color name="topbar_icon_secondary">#8E9192</color>
+    <color name="nav_item_active_bg">#1AA6C8FF</color>
+    <color name="checklist">#012A54</color>
+
+
+</resources>
